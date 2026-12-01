@@ -1,10 +1,6 @@
-# Linux 内核揭秘
+# Linux -insides-zh/blob/master/SUMMARY.md)。
 
-本仓库包含一本关于 Linux 内核及其内在机理的在编书籍，是 [linux-insides](https://github.com/0xAX/linux-insides) 的中文翻译版本。
-
-**目的很简单** - 分享 Linux 内核内部原理及相关底层主题的知识。如果你想了解 Linux 内核的底层运作，请查阅[目录](https://github.com/hust-open-atom-club/linux-insides-zh/blob/master/SUMMARY.md)。
-
-**问题/建议**: 如有相关问题或建议，请提交 issue。一方面，对于英文原文问题，请在上游仓库 - [linux-insides](https://github.com/0xAX/linux-insides) 中提交 issue；另一方面，对于中文翻译问题，请在下游仓库 - [linux-insides-zh](https://github.com/hust-open-atom-club/linux-insides-zh) 中提交 issue。
+**问题/请在下游仓库 - [linux-insides-zh](https://github.com/hust-open-atom-club/linux-insides-zh) 中提交 issue。
 
 ## 前置要求
 
